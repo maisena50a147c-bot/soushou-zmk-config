@@ -70,13 +70,12 @@ keymap {
 	
     layer_1 {
         bindings = <
-            &kp GRAVE &kp N1  &kp N2  &kp N3  &kp N4  &kp N5       &kp N6    &kp N7   &kp N8   &kp N9    &kp N0 &kp DEL
-            &trans    &trans &trans &trans &trans &trans           &kp PG_UP &kp HOME &kp UP   &kp END   &trans &trans
-            &trans    &trans &trans &trans &trans &trans           &kp PG_DN &kp LEFT &kp DOWN &kp RIGHT &trans &trans
-            &trans    &trans               &trans &trans           &trans    &trans                      &trans &trans
+            &trans &kp F1   &kp F2   &kp F3   &kp F4    &kp F5       &kp F6    &kp F7    &kp F8    &kp F9    &kp F10 &kp F11
+            &trans &kp LBKT &trans   &kp UP   &kp ENTER &kp DEL      &kp PG_UP &mkp LCLK &mkp MCLK &mkp RCLK &trans  &kp F12
+            &trans &trans   &kp LEFT &kp DOWN &kp RIGHT &kp BSPC     &kp PG_DN &trans    &trans    &trans    &trans  &trans
+            &trans &trans            &trans   &trans                 &trans    &trans                        &trans  &trans
         >;
     };
-
     layer_2 {
         bindings = <
             &trans &kp F1  &kp F2  &kp F3  &kp F4  &kp F5     &trans  &trans    &kp MINUS &kp EQUAL &trans     &trans
