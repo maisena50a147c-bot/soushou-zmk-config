@@ -29,9 +29,6 @@
 /{
     combos {
         compatible = "zmk,combos";
-		//左クリックのコンボ 19はJのキー 20はKのキーに相当します。
-    combos {
-        compatible = "zmk,combos";
 
         combo_LCLK {
             timeout-ms = <50>;
