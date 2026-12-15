@@ -113,8 +113,14 @@ keymap {
             &trans &trans               &trans &trans      &trans  &out OUT_BLE                                    &trans         &trans
         >;
     };
-    scroll {
-        status = "reserved";
+
+    layer_4 {
+        bindings = <
+            &kp LS(N1) &kp LS(N2) &kp LS(N3) &kp LS(N4) &kp LS(N5) &kp LS(N6)    &kp LS(N7) &kp LS(N8) &kp LS(N9) &kp LS(MINUS) &kp LS(EQUAL) &kp LS(INT3)
+            &trans     &kp LS(RBKT) &kp LS(NUHS) &kp RBKT &kp NUHS &kp INT1      &kp LS(SEMI) &kp MINUS &kp LS(SQT) &kp SLASH &kp LS(INT1) &kp RSHFT
+            &trans     &trans       &kp HOME     &kp PG_UP &kp PG_DN &kp END     &kp LEFT &kp DOWN &kp UP &kp RIGHT &kp BSPC &kp DEL
+            &trans     &trans                    &trans    &trans               &trans   &trans                 &trans   &trans
+        >;
     };
 
     extra2 {
