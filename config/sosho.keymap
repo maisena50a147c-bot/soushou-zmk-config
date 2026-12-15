@@ -30,26 +30,29 @@
     combos {
         compatible = "zmk,combos";
 		//左クリックのコンボ 19はJのキー 20はKのキーに相当します。
-	    combo_LCLK {
+    combos {
+        compatible = "zmk,combos";
+
+        combo_LCLK {
             timeout-ms = <50>;
             key-positions = <19 20>;
             bindings = <&mkp LCLK>;
+            layers = <0>;
         };
 
-		//右クリックのコンボ 20 K 21 L
         combo_RCLK {
             timeout-ms = <50>;
             key-positions = <20 21>;
             bindings = <&mkp RCLK>;
+            layers = <0>;
         };
 
-		//ホイールクリックのコンボ 19 J 21 L
-	    combo_MCLK {
+        combo_MCLK {
             timeout-ms = <90>;
             key-positions = <19 21>;
             bindings = <&mkp MCLK>;
+            layers = <0>;
         };
-
     };
 };
 
@@ -59,12 +62,12 @@ keymap {
 
     default_layer {
         bindings = <
-            &kp TAB    &kp Q   &kp W  &kp E  &kp R  &kp T      &kp Y  &kp U  &kp I      &kp O    &kp P     &kp BSPC
-            &kp LCTRL  &kp A   &kp S  &kp D  &kp F  &kp G      &kp H  &kp J  &kp K      &kp L    &kp SQT   &kp ENTER
-            &kp LSHFT  &kp Z   &kp X  &kp C  &kp V  &kp B      &kp N  &kp M  &kp COMMA  &kp DOT  &kp SLASH &kp LSHFT
-            &kp ESC    &kp LALT              &mo 2  &kp SPACE  &mo 1  &kp LA(GRAVE)              &mo 3     &kp LGUI
+            &kp ESC   &kp Q  &kp W  &kp E  &kp R  &kp T       &kp Y  &kp U  &kp I      &kp O    &kp P    &kp MINUS
+            &kp TAB   &kp A  &kp S  &kp D  &kp F  &kp G       &kp H  &kp J  &kp K      &kp L    &kp SEMI &lt 1 SQT
+            &kp LSHFT &kp Z  &kp X  &kp C  &kp V  &kp B       &kp N  &kp M  &kp COMMA  &kp DOT  &kp SLASH &kp RCTRL
+            &kp LGUI  &kp LALT      &lt 1 CAPS &kp SPACE      &lt 2 BSPC   &lt 4 ENTER           &mo 3   &kp RSHFT
         >;
-		//&ec_ms_lとrは、上のビヘイビアで作ったもの。
+
         sensor-bindings = <&ec_ms_l SCRL_LEFT SCRL_RIGHT &ec_ms_r SCRL_DOWN SCRL_UP>;
     };
 	
