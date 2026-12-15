@@ -93,16 +93,16 @@ keymap {
             &trans &trans            &trans   &trans                 &trans    &trans                        &trans  &trans
         >;
     };
+
     layer_2 {
         bindings = <
-            &trans &kp F1  &kp F2  &kp F3  &kp F4  &kp F5     &trans  &trans    &kp MINUS &kp EQUAL &trans     &trans
-            &trans &kp F6  &kp F7  &kp F8  &kp F9  &kp F10    &trans  &kp LBKT  &kp RBKT  &kp NUBS  &trans     &trans
-            &trans &kp F11 &kp F12 &kp F13 &kp F14 &kp F15    &trans  &kp SEMI  &kp SQT   &trans    &kp QMARK  &kp BSLH
-            &trans &trans                  &trans  &trans     &trans  &trans                        &trans     &trans
+            &trans &kp LS(ENTER) &kp N7 &kp N8 &kp N9 &kp BSPC    &kp LC(Y) &kp F2   &kp UP    &kp F4    &trans        &trans
+            &trans &kp SLASH     &kp N4 &kp N5 &kp N6 &kp TAB     &kp LC(S) &kp LEFT &kp DOWN  &kp RIGHT &kp LC(PG_UP) &kp LC(PG_DN)
+            &trans &kp LS(SEMI)  &kp N1 &kp N2 &kp N3 &kp ENTER   &kp LC(Z) &kp LC(X) &kp LC(C) &kp LC(V) &trans        &trans
+            &kp LALT &kp DOT            &kp N0 &trans            &trans    &trans                       &trans        &trans
         >;
-		//レイヤー2のときだけ、左手のエンコーダを回すとボリュームの上下ができるようになっています。
-		sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP &ec_ms_r SCRL_DOWN SCRL_UP>;
 
+        sensor-bindings = <&ec_ms_l SCRL_LEFT SCRL_RIGHT &ec_ms_r SCRL_DOWN SCRL_UP>;
     };
 
     layer_3 {
