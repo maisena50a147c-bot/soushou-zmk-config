@@ -34,6 +34,12 @@
             compatible = "zmk,behavior-encoder-mouse-scroll";
             #sensor-binding-cells = <2>;
         };
+		        enc_scroll: enc_scroll {
+            compatible = "zmk,behavior-sensor-rotate-var";
+            #sensor-binding-cells = <2>;
+            bindings = <&msc>, <&msc>;
+            tap-ms = <20>;
+        };
     };
 };
 
@@ -82,7 +88,7 @@ keymap {
             &kp LGUI  &kp LALT      &lt 1 CAPS &kp SPACE      &lt 2 BSPC   &lt 4 ENTER           &mo 3   &kp RSHFT
         >;
 
-        sensor-bindings = <&inc_dec_kp 0 0 &inc_dec_kp LC(PG_UP) LC(PG_DN)>;
+        sensor-bindings = <&enc_scroll SCRL_UP SCRL_DOWN &inc_dec_kp LC(PG_UP) LC(PG_DN)>;
     };
 	
     layer_1 {
