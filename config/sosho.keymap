@@ -102,7 +102,7 @@ keymap {
             &kp LALT &kp DOT            &kp N0 &trans            &trans    &trans                       &trans        &trans
         >;
 
-        sensor-bindings = <&ec_ms_l SCRL_LEFT SCRL_RIGHT &ec_ms_r SCRL_DOWN SCRL_UP>;
+        sensor-bindings = <&ec_ms_l SCRL_UP SCRL_DOWN &inc_dec_kp LC(PG_UP) LC(PG_DN)>;
     };
 
     layer_3 {
