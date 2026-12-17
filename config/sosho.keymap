@@ -106,6 +106,7 @@ keymap {
   			&trans &trans &kp LEFT &kp DOWN &kp RIGHT &kp BSPC     &kp PG_DN &ctrl_lclk &trans &trans &trans &trans
             &trans &trans            &trans   &trans                 &trans    &trans                        &trans  &trans
         >;
+		sensor-bindings = <&enc_scroll SCRL_UP SCRL_DOWN &inc_dec_kp LA(LS(ESC)) LA(ESC)>;
     };
 
     layer_2 {
