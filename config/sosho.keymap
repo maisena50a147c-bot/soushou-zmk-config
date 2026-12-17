@@ -108,7 +108,7 @@ keymap {
             &kp LALT &kp DOT            &kp N0 &trans            &trans    &trans                       &trans        &trans
         >;
 
-        sensor-bindings = <&ec_ms_l SCRL_UP SCRL_DOWN &inc_dec_kp LC(PG_UP) LC(PG_DN)>;
+        sensor-bindings = <&enc_scroll SCRL_UP SCRL_DOWN &inc_dec_kp LC(PG_UP) LC(PG_DN)>;
     };
 
     layer_3 {
